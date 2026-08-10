@@ -1,19 +1,11 @@
-function Header(){
-    return(
-        <div style={{backgroundColor : "slateblue",
-            width:'100%',
-            aspectRatio : '100%',
-            position:"fixed", top:0
-           
-        
-        }}>
-            <h1 style={{
-                margin: '4px',
-                padding: '4px',
-                textAlign: 'center',
+import React from 'react';
 
-            }}> To-Do App </h1>
-            </div>
-    )
+function Header() {
+    return (
+        <header className="app-header">
+            <h1>My Todo App</h1>
+        </header>
+    );
 }
+
 export default Header;
